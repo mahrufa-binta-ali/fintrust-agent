@@ -27,7 +27,7 @@ Intervals resample entire original-question clusters, conditional on fixed outpu
 
 ![stress heatmap](stress_heatmap.png)
 
-![risk coverage](risk_coverage.png)
+![risk coverage](risk_coverage.svg)
 
 ![cost sensitivity](cost_sensitivity.png)
 

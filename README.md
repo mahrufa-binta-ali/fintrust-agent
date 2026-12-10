@@ -88,7 +88,9 @@ Counts refer to agreement with the original reference, not truth under edited ev
 
 The development cost at threshold 0–0.90 was 800 units per 100 cases (10 correct, 1 wrong, 4 reviews); at 0.95 it was 500, selecting review-all. No verified development or test score exceeded 0.90 in this run. This exposes the fragility of subjective confidence as a gating signal and the influence of the assumed cost ratio. The selected policy rejected every held-out case, so it offers no automation advantage over review-all. The untuned verified-agreement baseline must not be confused with the cost-selected policy.
 
-![Risk coverage](results/risk_coverage.png)
+![Confidence threshold response: coverage and accepted-answer error](results/risk_coverage.svg)
+
+Each tested cutoff is displayed separately. Seven cutoffs (0–0.90) produce identical held-out coverage (4/15) and zero observed errors among those four accepted answers. At 0.95 and above, coverage is zero and accepted-answer error is undefined (N/A), not zero. The >100% cutoff is the explicit review-all sentinel.
 
 ### 4. Hypothetical decision costs
 
