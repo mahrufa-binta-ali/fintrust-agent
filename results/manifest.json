@@ -1,0 +1,31 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "provider": "api",
+  "seed": 2026,
+  "dev_n": 3,
+  "test_n": 3,
+  "eligible_dev_candidates": 872,
+  "eligible_test_candidates": 1119,
+  "dev_sha256": "a847fb7e0d61a3125a1e2909852df6b89f1ee64d2c5ff1bf689e332214deee51",
+  "test_sha256": "831dbfb2e785dbc227f895ce3f24046433467aec67b09db2bd6ac7692a8a30dc",
+  "threshold": 0.95,
+  "error_cost": 100,
+  "review_cost": 5,
+  "bootstrap": 1000,
+  "variants": [
+    "clean",
+    "distractor_removed",
+    "support_removed",
+    "support_conflict",
+    "support_changed"
+  ],
+  "num_ctx": 8192,
+  "protocol_version": 3,
+  "new_model_calls": 9,
+  "cache_hits": 51,
+  "elapsed_seconds": 88.8,
+  "python": "3.12.10",
+  "numpy": "2.5.5",
+  "pandas": "2.3.3",
+  "note": "FinQA numerical eligible subset; original-answer retention under artificial corruption, not counterfactual truth or proof of evidence insufficiency."
+}

@@ -1,0 +1,15 @@
+variant,reason,count
+clean,crosscheck_disagreement,1
+clean,direct_unavailable,1
+clean,ok,1
+distractor_removed,crosscheck_disagreement,1
+distractor_removed,direct_unavailable,1
+distractor_removed,ok,1
+support_changed,crosscheck_disagreement,1
+support_changed,direct_unavailable,1
+support_changed,ok,1
+support_conflict,abstain,1
+support_conflict,direct_unavailable,1
+support_conflict,ok,1
+support_removed,abstain,2
+support_removed,crosscheck_disagreement,1

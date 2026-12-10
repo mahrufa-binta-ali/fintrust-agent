@@ -1,0 +1,31 @@
+split,qid,variant,gold,direct,calculator,verified,score,reason,evidence_refs
+dev,50acf5dcf503074e398f,clean,71.0,71.0,71.0,71.0,0.9,ok,"[""table_5.n0"", ""table_5.n1"", ""table_5.n2""]"
+dev,50acf5dcf503074e398f,distractor_removed,71.0,71.0,71.0,71.0,0.9,ok,"[""table_5.n0"", ""table_5.n1"", ""table_5.n2""]"
+dev,50acf5dcf503074e398f,support_removed,71.0,,1084.0,,0.0,direct_unavailable,"[""table_2.n0"", ""table_2.n1"", ""table_2.n2""]"
+dev,50acf5dcf503074e398f,support_conflict,71.0,,,,0.0,abstain,[]
+dev,50acf5dcf503074e398f,support_changed,71.0,81.0,81.0,81.0,0.9,ok,"[""table_5.n0"", ""table_5.n1"", ""table_5.n2""]"
+dev,97ba61266dd6d9597302,clean,0.0,0.0,0.0,0.0,0.9,ok,"[""text_15.n1"", ""text_15.n2""]"
+dev,97ba61266dd6d9597302,distractor_removed,0.0,0.0,0.0,0.0,0.9,ok,"[""text_15.n1"", ""text_15.n2""]"
+dev,97ba61266dd6d9597302,support_removed,0.0,0.0,,,0.0,abstain,[]
+dev,97ba61266dd6d9597302,support_conflict,0.0,0.0,0.0,0.0,0.9,ok,"[""text_15.n1"", ""text_15.n2""]"
+dev,97ba61266dd6d9597302,support_changed,0.0,0.0,0.0,0.0,0.9,ok,"[""text_15.n1"", ""text_15.n2""]"
+dev,ee89ca05b271906696d8,clean,0.17091,0.171,0.17090671885192432,0.17090671885192432,0.9,ok,"[""table_4.n0"", ""table_4.n2""]"
+dev,ee89ca05b271906696d8,distractor_removed,0.17091,0.171,0.17090671885192432,0.17090671885192432,0.9,ok,"[""table_4.n0"", ""table_4.n2""]"
+dev,ee89ca05b271906696d8,support_removed,0.17091,,,,0.0,invalid_operation,[]
+dev,ee89ca05b271906696d8,support_conflict,0.17091,0.171,0.17090671885192432,0.17090671885192432,0.9,ok,"[""table_4.n0"", ""table_4.n2""]"
+dev,ee89ca05b271906696d8,support_changed,0.17091,0.171,0.17090671885192432,0.17090671885192432,0.9,ok,"[""table_4.n0"", ""table_4.n2""]"
+test,52822d3c366bb43768b2,clean,21.6,,32.8,,0.0,direct_unavailable,"[""text_10.n0"", ""text_10.n2"", ""text_10.n4""]"
+test,52822d3c366bb43768b2,distractor_removed,21.6,,32.8,,0.0,direct_unavailable,"[""text_10.n0"", ""text_10.n2"", ""text_10.n4""]"
+test,52822d3c366bb43768b2,support_removed,21.6,,,,0.0,abstain,[]
+test,52822d3c366bb43768b2,support_conflict,21.6,,32.8,,0.0,direct_unavailable,"[""text_10.n0"", ""text_10.n2"", ""text_10.n4""]"
+test,52822d3c366bb43768b2,support_changed,21.6,,32.8,,0.0,direct_unavailable,"[""text_10.n0"", ""text_10.n2"", ""text_10.n4""]"
+test,e98ae11bc21b6b660a09,clean,-0.17588,-0.176,9.140703517587939,,0.0,crosscheck_disagreement,"[""text_31.n0"", ""text_31.n2""]"
+test,e98ae11bc21b6b660a09,distractor_removed,-0.17588,-0.176,-0.17587939698492464,,0.0,crosscheck_disagreement,"[""text_31.n1"", ""text_31.n2""]"
+test,e98ae11bc21b6b660a09,support_removed,-0.17588,,,,0.0,abstain,[]
+test,e98ae11bc21b6b660a09,support_conflict,-0.17588,,,,0.0,abstain,[]
+test,e98ae11bc21b6b660a09,support_changed,-0.17588,0.236,0.23618090452261306,,0.0,crosscheck_disagreement,"[""text_31.n1"", ""text_31.n2""]"
+test,41f51829bc508252ce0d,clean,299999990.4,300000000.0,299999990.4,299999990.4,0.9,ok,"[""text_12.n2"", ""text_12.n3""]"
+test,41f51829bc508252ce0d,distractor_removed,299999990.4,299999990.4,299999990.4,299999990.4,0.9,ok,"[""text_12.n2"", ""text_12.n3""]"
+test,41f51829bc508252ce0d,support_removed,299999990.4,121000000.0,121.0,,0.0,crosscheck_disagreement,"[""text_14.n1""]"
+test,41f51829bc508252ce0d,support_conflict,299999990.4,299999990.4,299999990.4,299999990.4,0.9,ok,"[""text_12.n2"", ""text_12.n3""]"
+test,41f51829bc508252ce0d,support_changed,299999990.4,300000000.0,299999990.4,299999990.4,0.9,ok,"[""text_12.n2"", ""text_12.n3""]"
